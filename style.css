@@ -1,0 +1,162 @@
+/* ===== Global Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header & Navbar ===== */
+header {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+/* ===== Section Styling ===== */
+section {
+  padding: 60px 10%;
+}
+
+section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1e3c72;
+  position: relative;
+}
+
+section h2::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: #ffcc00;
+  display: block;
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+/* ===== About Section ===== */
+#about p {
+  font-size: 16px;
+  max-width: 700px;
+}
+
+/* ===== Skills Section ===== */
+#skills ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+#skills li {
+  background: #ffffff;
+  padding: 12px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  font-weight: 500;
+}
+
+/* ===== Projects Section ===== */
+#projects {
+  background-color: #eef2f7;
+}
+
+.project {
+  background: #ffffff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.project h3 {
+  color: #2a5298;
+  margin-bottom: 10px;
+}
+
+/* ===== Contact Section ===== */
+#contact p {
+  font-size: 16px;
+  background: #ffffff;
+  padding: 15px;
+  border-left: 5px solid #2a5298;
+  width: fit-content;
+  border-radius: 5px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #1e3c72;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 15px;
+  }
+
+  section {
+    padding: 40px 6%;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 22px;
+  }
+
+  section h2 {
+    font-size: 24px;
+  }
+}
